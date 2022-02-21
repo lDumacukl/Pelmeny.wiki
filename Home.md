@@ -1,2 +1,2 @@
 # Я Димон 
-https://ldumacukl.github.io/Pelmeny/before_29/index.html
+https://ldumacukl.github.io/Pelmeny/before_39/index.html
